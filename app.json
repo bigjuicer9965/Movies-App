@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Cineby",
+    "slug": "cineby-movies",
+    "version": "1.0.0",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "scheme": "cineby",
+    "plugins": [],
+    "android": {
+      "package": "com.rayyan.cineby"
+    }
+  }
+}
